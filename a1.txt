@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 Modify by c4
+=======
+modify by a1
+>>>>>>> feature-1
