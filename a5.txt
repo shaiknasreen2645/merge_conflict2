@@ -1,3 +1,7 @@
 Hello
 Modify by c3
+<<<<<<< HEAD
 Modify by c4
+=======
+Modify by b2
+>>>>>>> feature-2
